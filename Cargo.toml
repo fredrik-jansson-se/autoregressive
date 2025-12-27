@@ -1,8 +1,8 @@
 [package]
 name = "autoregressive"
-version = "0.1.5"
+version = "0.1.6"
 authors = ["Fredrik Jansson <fj@avassa.io>"]
-edition = "2018"
+edition = "2024"
 description = "Simple autoregressive model for generate series data"
 license = "Apache-2.0"
 repository="https://github.com/fredrik-jansson-se/autoregressive"
@@ -10,8 +10,8 @@ documentation = "https://docs.rs/autoregressive"
 
 [dependencies]
 num-traits = "0.2"
-rand="0.8"
-rand_distr = "0.4"
+rand="0.9"
+rand_distr = "0.5"
 
 [dev-dependencies]
 plotters="0.3"

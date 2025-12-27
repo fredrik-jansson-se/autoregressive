@@ -1,5 +1,3 @@
-use std::usize;
-
 use autoregressive::univariate::Autoregressive;
 use plotters::{coord::Shift, prelude::*};
 

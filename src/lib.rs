@@ -52,7 +52,7 @@ pub mod univariate {
 
         /// Next value from the AR model
         pub fn step(&mut self) -> F {
-            let mut rng = rand::thread_rng();
+            let mut rng = rand::rng();
             let epsilon: F = self.noise.sample(&mut rng);
             let new_x = self.c
                 + self
